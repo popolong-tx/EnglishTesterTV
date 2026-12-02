@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">单词锁</string>
+    <string name="accessibility_desc">单词锁守护服务：防止未完成学习任务时切出应用</string>
+</resources>

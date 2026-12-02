@@ -1,0 +1,1207 @@
+{
+  "name": "FCE 托底词库",
+  "version": 1,
+  "source": "Oxford 3000 CEFR B2 级别（对应 FCE / B2 First），精选 300 核心词",
+  "words": [
+    {
+      "word": "abandon",
+      "meaning": "放弃"
+    },
+    {
+      "word": "absolute",
+      "meaning": "绝对的"
+    },
+    {
+      "word": "academic",
+      "meaning": "学术的"
+    },
+    {
+      "word": "acceptable",
+      "meaning": "可接受的"
+    },
+    {
+      "word": "accompany",
+      "meaning": "陪伴"
+    },
+    {
+      "word": "accurate",
+      "meaning": "准确的"
+    },
+    {
+      "word": "accuse",
+      "meaning": "指控"
+    },
+    {
+      "word": "acknowledge",
+      "meaning": "承认"
+    },
+    {
+      "word": "acquire",
+      "meaning": "获得"
+    },
+    {
+      "word": "actual",
+      "meaning": "实际的"
+    },
+    {
+      "word": "adapt",
+      "meaning": "适应"
+    },
+    {
+      "word": "additional",
+      "meaning": "额外的"
+    },
+    {
+      "word": "address",
+      "meaning": "处理；地址"
+    },
+    {
+      "word": "administration",
+      "meaning": "管理"
+    },
+    {
+      "word": "adopt",
+      "meaning": "采纳；收养"
+    },
+    {
+      "word": "advance",
+      "meaning": "进步"
+    },
+    {
+      "word": "affair",
+      "meaning": "事务"
+    },
+    {
+      "word": "afterwards",
+      "meaning": "之后"
+    },
+    {
+      "word": "agency",
+      "meaning": "机构"
+    },
+    {
+      "word": "agenda",
+      "meaning": "议程"
+    },
+    {
+      "word": "aggressive",
+      "meaning": "侵略性的"
+    },
+    {
+      "word": "aid",
+      "meaning": "援助"
+    },
+    {
+      "word": "aircraft",
+      "meaning": "飞机"
+    },
+    {
+      "word": "alarm",
+      "meaning": "警报"
+    },
+    {
+      "word": "alter",
+      "meaning": "改变"
+    },
+    {
+      "word": "amount",
+      "meaning": "数量"
+    },
+    {
+      "word": "anger",
+      "meaning": "愤怒"
+    },
+    {
+      "word": "angle",
+      "meaning": "角度"
+    },
+    {
+      "word": "anniversary",
+      "meaning": "周年"
+    },
+    {
+      "word": "annual",
+      "meaning": "年度的"
+    },
+    {
+      "word": "anxious",
+      "meaning": "焦虑的"
+    },
+    {
+      "word": "apparent",
+      "meaning": "明显的"
+    },
+    {
+      "word": "apparently",
+      "meaning": "显然"
+    },
+    {
+      "word": "appeal",
+      "meaning": "呼吁；吸引力"
+    },
+    {
+      "word": "approach",
+      "meaning": "方法；接近"
+    },
+    {
+      "word": "appropriate",
+      "meaning": "适当的"
+    },
+    {
+      "word": "approval",
+      "meaning": "批准"
+    },
+    {
+      "word": "approve",
+      "meaning": "赞成"
+    },
+    {
+      "word": "arise",
+      "meaning": "出现"
+    },
+    {
+      "word": "artificial",
+      "meaning": "人造的"
+    },
+    {
+      "word": "artistic",
+      "meaning": "艺术的"
+    },
+    {
+      "word": "ashamed",
+      "meaning": "羞愧的"
+    },
+    {
+      "word": "aspect",
+      "meaning": "方面"
+    },
+    {
+      "word": "assess",
+      "meaning": "评估"
+    },
+    {
+      "word": "assessment",
+      "meaning": "评估"
+    },
+    {
+      "word": "associate",
+      "meaning": "联系"
+    },
+    {
+      "word": "association",
+      "meaning": "协会"
+    },
+    {
+      "word": "assume",
+      "meaning": "假设"
+    },
+    {
+      "word": "attempt",
+      "meaning": "尝试"
+    },
+    {
+      "word": "bacteria",
+      "meaning": "细菌"
+    },
+    {
+      "word": "barrier",
+      "meaning": "障碍"
+    },
+    {
+      "word": "basically",
+      "meaning": "基本上"
+    },
+    {
+      "word": "battle",
+      "meaning": "战斗"
+    },
+    {
+      "word": "bear",
+      "meaning": "忍受；熊"
+    },
+    {
+      "word": "beg",
+      "meaning": "乞求"
+    },
+    {
+      "word": "beyond",
+      "meaning": "超越"
+    },
+    {
+      "word": "bitter",
+      "meaning": "苦的"
+    },
+    {
+      "word": "blame",
+      "meaning": "责备"
+    },
+    {
+      "word": "blind",
+      "meaning": "失明的"
+    },
+    {
+      "word": "bond",
+      "meaning": "纽带"
+    },
+    {
+      "word": "border",
+      "meaning": "边界"
+    },
+    {
+      "word": "brief",
+      "meaning": "简短的"
+    },
+    {
+      "word": "broad",
+      "meaning": "宽的"
+    },
+    {
+      "word": "broadcast",
+      "meaning": "广播"
+    },
+    {
+      "word": "budget",
+      "meaning": "预算"
+    },
+    {
+      "word": "bullet",
+      "meaning": "子弹"
+    },
+    {
+      "word": "bunch",
+      "meaning": "束"
+    },
+    {
+      "word": "cable",
+      "meaning": "电缆"
+    },
+    {
+      "word": "calculate",
+      "meaning": "计算"
+    },
+    {
+      "word": "cancel",
+      "meaning": "取消"
+    },
+    {
+      "word": "cancer",
+      "meaning": "癌症"
+    },
+    {
+      "word": "capable",
+      "meaning": "有能力的"
+    },
+    {
+      "word": "capacity",
+      "meaning": "容量"
+    },
+    {
+      "word": "capture",
+      "meaning": "捕获"
+    },
+    {
+      "word": "cast",
+      "meaning": "投掷"
+    },
+    {
+      "word": "cell",
+      "meaning": "细胞"
+    },
+    {
+      "word": "chain",
+      "meaning": "链"
+    },
+    {
+      "word": "chairman",
+      "meaning": "主席"
+    },
+    {
+      "word": "challenge",
+      "meaning": "挑战"
+    },
+    {
+      "word": "characteristic",
+      "meaning": "特征"
+    },
+    {
+      "word": "chart",
+      "meaning": "图表"
+    },
+    {
+      "word": "chief",
+      "meaning": "主要的"
+    },
+    {
+      "word": "circumstance",
+      "meaning": "环境"
+    },
+    {
+      "word": "cite",
+      "meaning": "引用"
+    },
+    {
+      "word": "citizen",
+      "meaning": "公民"
+    },
+    {
+      "word": "civil",
+      "meaning": "公民的"
+    },
+    {
+      "word": "classic",
+      "meaning": "经典的"
+    },
+    {
+      "word": "closely",
+      "meaning": "紧密地"
+    },
+    {
+      "word": "collapse",
+      "meaning": "倒塌"
+    },
+    {
+      "word": "combination",
+      "meaning": "结合"
+    },
+    {
+      "word": "comfort",
+      "meaning": "舒适"
+    },
+    {
+      "word": "command",
+      "meaning": "命令"
+    },
+    {
+      "word": "commission",
+      "meaning": "委员会"
+    },
+    {
+      "word": "commitment",
+      "meaning": "承诺"
+    },
+    {
+      "word": "committee",
+      "meaning": "委员会"
+    },
+    {
+      "word": "commonly",
+      "meaning": "通常"
+    },
+    {
+      "word": "complex",
+      "meaning": "复杂的"
+    },
+    {
+      "word": "complicated",
+      "meaning": "复杂的"
+    },
+    {
+      "word": "component",
+      "meaning": "组成部分"
+    },
+    {
+      "word": "concentration",
+      "meaning": "专注"
+    },
+    {
+      "word": "concept",
+      "meaning": "概念"
+    },
+    {
+      "word": "concern",
+      "meaning": "关心"
+    },
+    {
+      "word": "concerned",
+      "meaning": "关心的"
+    },
+    {
+      "word": "conduct",
+      "meaning": "进行"
+    },
+    {
+      "word": "confidence",
+      "meaning": "信心"
+    },
+    {
+      "word": "conflict",
+      "meaning": "冲突"
+    },
+    {
+      "word": "confusing",
+      "meaning": "令人困惑的"
+    },
+    {
+      "word": "conscious",
+      "meaning": "有意识的"
+    },
+    {
+      "word": "conservative",
+      "meaning": "保守的"
+    },
+    {
+      "word": "consideration",
+      "meaning": "考虑"
+    },
+    {
+      "word": "consistent",
+      "meaning": "一致的"
+    },
+    {
+      "word": "constant",
+      "meaning": "不断的"
+    },
+    {
+      "word": "constantly",
+      "meaning": "不断地"
+    },
+    {
+      "word": "construct",
+      "meaning": "建造"
+    },
+    {
+      "word": "construction",
+      "meaning": "建设"
+    },
+    {
+      "word": "contemporary",
+      "meaning": "当代的"
+    },
+    {
+      "word": "contest",
+      "meaning": "比赛"
+    },
+    {
+      "word": "contract",
+      "meaning": "合同"
+    },
+    {
+      "word": "contribute",
+      "meaning": "贡献"
+    },
+    {
+      "word": "contribution",
+      "meaning": "贡献"
+    },
+    {
+      "word": "convert",
+      "meaning": "转换"
+    },
+    {
+      "word": "convinced",
+      "meaning": "确信的"
+    },
+    {
+      "word": "core",
+      "meaning": "核心"
+    },
+    {
+      "word": "corporate",
+      "meaning": "公司的"
+    },
+    {
+      "word": "council",
+      "meaning": "委员会"
+    },
+    {
+      "word": "county",
+      "meaning": "郡"
+    },
+    {
+      "word": "courage",
+      "meaning": "勇气"
+    },
+    {
+      "word": "crash",
+      "meaning": "撞车"
+    },
+    {
+      "word": "creation",
+      "meaning": "创造"
+    },
+    {
+      "word": "creature",
+      "meaning": "生物"
+    },
+    {
+      "word": "credit",
+      "meaning": "信用"
+    },
+    {
+      "word": "crew",
+      "meaning": "全体船员"
+    },
+    {
+      "word": "crisis",
+      "meaning": "危机"
+    },
+    {
+      "word": "criterion",
+      "meaning": "标准"
+    },
+    {
+      "word": "critic",
+      "meaning": "评论家"
+    },
+    {
+      "word": "critical",
+      "meaning": "批判的"
+    },
+    {
+      "word": "criticism",
+      "meaning": "批评"
+    },
+    {
+      "word": "criticize",
+      "meaning": "批评"
+    },
+    {
+      "word": "crop",
+      "meaning": "农作物"
+    },
+    {
+      "word": "crucial",
+      "meaning": "关键的"
+    },
+    {
+      "word": "cure",
+      "meaning": "治愈"
+    },
+    {
+      "word": "curve",
+      "meaning": "曲线"
+    },
+    {
+      "word": "debate",
+      "meaning": "辩论"
+    },
+    {
+      "word": "debt",
+      "meaning": "债务"
+    },
+    {
+      "word": "decent",
+      "meaning": "体面的"
+    },
+    {
+      "word": "declare",
+      "meaning": "宣布"
+    },
+    {
+      "word": "decline",
+      "meaning": "下降"
+    },
+    {
+      "word": "decrease",
+      "meaning": "减少"
+    },
+    {
+      "word": "defeat",
+      "meaning": "击败"
+    },
+    {
+      "word": "defence",
+      "meaning": "防御"
+    },
+    {
+      "word": "defend",
+      "meaning": "保卫"
+    },
+    {
+      "word": "delay",
+      "meaning": "延迟"
+    },
+    {
+      "word": "deliberate",
+      "meaning": "故意的"
+    },
+    {
+      "word": "delight",
+      "meaning": "高兴"
+    },
+    {
+      "word": "delighted",
+      "meaning": "高兴的"
+    },
+    {
+      "word": "demand",
+      "meaning": "要求"
+    },
+    {
+      "word": "demonstrate",
+      "meaning": "演示"
+    },
+    {
+      "word": "deny",
+      "meaning": "否认"
+    },
+    {
+      "word": "depressed",
+      "meaning": "沮丧的"
+    },
+    {
+      "word": "depth",
+      "meaning": "深度"
+    },
+    {
+      "word": "deserve",
+      "meaning": "应得"
+    },
+    {
+      "word": "desire",
+      "meaning": "渴望"
+    },
+    {
+      "word": "desperate",
+      "meaning": "绝望的"
+    },
+    {
+      "word": "detail",
+      "meaning": "细节"
+    },
+    {
+      "word": "detect",
+      "meaning": "探测"
+    },
+    {
+      "word": "discipline",
+      "meaning": "纪律"
+    },
+    {
+      "word": "dismiss",
+      "meaning": "解雇"
+    },
+    {
+      "word": "display",
+      "meaning": "展示"
+    },
+    {
+      "word": "distribute",
+      "meaning": "分发"
+    },
+    {
+      "word": "distribution",
+      "meaning": "分配"
+    },
+    {
+      "word": "district",
+      "meaning": "地区"
+    },
+    {
+      "word": "division",
+      "meaning": "划分"
+    },
+    {
+      "word": "domestic",
+      "meaning": "国内的"
+    },
+    {
+      "word": "dominate",
+      "meaning": "支配"
+    },
+    {
+      "word": "draft",
+      "meaning": "草稿"
+    },
+    {
+      "word": "dramatic",
+      "meaning": "戏剧性的"
+    },
+    {
+      "word": "efficient",
+      "meaning": "高效的"
+    },
+    {
+      "word": "elderly",
+      "meaning": "年长的"
+    },
+    {
+      "word": "elect",
+      "meaning": "选举"
+    },
+    {
+      "word": "emerge",
+      "meaning": "出现"
+    },
+    {
+      "word": "emotional",
+      "meaning": "情感的"
+    },
+    {
+      "word": "emphasis",
+      "meaning": "强调"
+    },
+    {
+      "word": "emphasize",
+      "meaning": "强调"
+    },
+    {
+      "word": "enable",
+      "meaning": "使能够"
+    },
+    {
+      "word": "encounter",
+      "meaning": "遭遇"
+    },
+    {
+      "word": "engage",
+      "meaning": "参与"
+    },
+    {
+      "word": "enhance",
+      "meaning": "增强"
+    },
+    {
+      "word": "ensure",
+      "meaning": "确保"
+    },
+    {
+      "word": "enthusiasm",
+      "meaning": "热情"
+    },
+    {
+      "word": "enthusiastic",
+      "meaning": "热情的"
+    },
+    {
+      "word": "entire",
+      "meaning": "整个的"
+    },
+    {
+      "word": "entirely",
+      "meaning": "完全地"
+    },
+    {
+      "word": "establish",
+      "meaning": "建立"
+    },
+    {
+      "word": "estimate",
+      "meaning": "估计"
+    },
+    {
+      "word": "ethical",
+      "meaning": "道德的"
+    },
+    {
+      "word": "evaluate",
+      "meaning": "评估"
+    },
+    {
+      "word": "evil",
+      "meaning": "邪恶的"
+    },
+    {
+      "word": "examination",
+      "meaning": "考试"
+    },
+    {
+      "word": "executive",
+      "meaning": "行政的"
+    },
+    {
+      "word": "existence",
+      "meaning": "存在"
+    },
+    {
+      "word": "expectation",
+      "meaning": "期望"
+    },
+    {
+      "word": "expense",
+      "meaning": "费用"
+    },
+    {
+      "word": "expose",
+      "meaning": "暴露"
+    },
+    {
+      "word": "extend",
+      "meaning": "延伸"
+    },
+    {
+      "word": "extent",
+      "meaning": "程度"
+    },
+    {
+      "word": "external",
+      "meaning": "外部的"
+    },
+    {
+      "word": "extraordinary",
+      "meaning": "非凡的"
+    },
+    {
+      "word": "facility",
+      "meaning": "设施"
+    },
+    {
+      "word": "failure",
+      "meaning": "失败"
+    },
+    {
+      "word": "faith",
+      "meaning": "信念"
+    },
+    {
+      "word": "fault",
+      "meaning": "过错"
+    },
+    {
+      "word": "feedback",
+      "meaning": "反馈"
+    },
+    {
+      "word": "fellow",
+      "meaning": "同伴"
+    },
+    {
+      "word": "finance",
+      "meaning": "财务"
+    },
+    {
+      "word": "finding",
+      "meaning": "发现"
+    },
+    {
+      "word": "firm",
+      "meaning": "公司；坚定的"
+    },
+    {
+      "word": "flame",
+      "meaning": "火焰"
+    },
+    {
+      "word": "flexible",
+      "meaning": "灵活的"
+    },
+    {
+      "word": "float",
+      "meaning": "漂浮"
+    },
+    {
+      "word": "forgive",
+      "meaning": "原谅"
+    },
+    {
+      "word": "former",
+      "meaning": "以前的"
+    },
+    {
+      "word": "fortune",
+      "meaning": "财富"
+    },
+    {
+      "word": "found",
+      "meaning": "建立"
+    },
+    {
+      "word": "freedom",
+      "meaning": "自由"
+    },
+    {
+      "word": "frequency",
+      "meaning": "频率"
+    },
+    {
+      "word": "fundamental",
+      "meaning": "基本的"
+    },
+    {
+      "word": "funding",
+      "meaning": "资金"
+    },
+    {
+      "word": "furthermore",
+      "meaning": "此外"
+    },
+    {
+      "word": "gain",
+      "meaning": "获得"
+    },
+    {
+      "word": "generate",
+      "meaning": "产生"
+    },
+    {
+      "word": "genre",
+      "meaning": "体裁"
+    },
+    {
+      "word": "govern",
+      "meaning": "治理"
+    },
+    {
+      "word": "gradual",
+      "meaning": "逐渐的"
+    },
+    {
+      "word": "gradually",
+      "meaning": "逐渐地"
+    },
+    {
+      "word": "grant",
+      "meaning": "授予"
+    },
+    {
+      "word": "guarantee",
+      "meaning": "保证"
+    },
+    {
+      "word": "handle",
+      "meaning": "处理"
+    },
+    {
+      "word": "harm",
+      "meaning": "伤害"
+    },
+    {
+      "word": "harmful",
+      "meaning": "有害的"
+    },
+    {
+      "word": "hearing",
+      "meaning": "听力"
+    },
+    {
+      "word": "hesitate",
+      "meaning": "犹豫"
+    },
+    {
+      "word": "hollow",
+      "meaning": "空的"
+    },
+    {
+      "word": "honour",
+      "meaning": "荣誉"
+    },
+    {
+      "word": "household",
+      "meaning": "家庭"
+    },
+    {
+      "word": "housing",
+      "meaning": "住房"
+    },
+    {
+      "word": "humorous",
+      "meaning": "幽默的"
+    },
+    {
+      "word": "humour",
+      "meaning": "幽默"
+    },
+    {
+      "word": "ideal",
+      "meaning": "理想的"
+    },
+    {
+      "word": "illustrate",
+      "meaning": "说明"
+    },
+    {
+      "word": "imagination",
+      "meaning": "想象力"
+    },
+    {
+      "word": "impatient",
+      "meaning": "不耐烦的"
+    },
+    {
+      "word": "imply",
+      "meaning": "暗示"
+    },
+    {
+      "word": "impress",
+      "meaning": "使印象深刻"
+    },
+    {
+      "word": "incident",
+      "meaning": "事件"
+    },
+    {
+      "word": "income",
+      "meaning": "收入"
+    },
+    {
+      "word": "increasingly",
+      "meaning": "越来越"
+    },
+    {
+      "word": "industrial",
+      "meaning": "工业的"
+    },
+    {
+      "word": "infection",
+      "meaning": "感染"
+    },
+    {
+      "word": "inform",
+      "meaning": "通知"
+    },
+    {
+      "word": "initial",
+      "meaning": "最初的"
+    },
+    {
+      "word": "initially",
+      "meaning": "最初"
+    },
+    {
+      "word": "initiative",
+      "meaning": "主动性"
+    },
+    {
+      "word": "inner",
+      "meaning": "内部的"
+    },
+    {
+      "word": "insight",
+      "meaning": "洞察力"
+    },
+    {
+      "word": "insist",
+      "meaning": "坚持"
+    },
+    {
+      "word": "inspire",
+      "meaning": "激励"
+    },
+    {
+      "word": "install",
+      "meaning": "安装"
+    },
+    {
+      "word": "instance",
+      "meaning": "例子"
+    },
+    {
+      "word": "institute",
+      "meaning": "机构"
+    },
+    {
+      "word": "insurance",
+      "meaning": "保险"
+    },
+    {
+      "word": "intense",
+      "meaning": "强烈的"
+    },
+    {
+      "word": "internal",
+      "meaning": "内部的"
+    },
+    {
+      "word": "interpret",
+      "meaning": "解释"
+    },
+    {
+      "word": "interrupt",
+      "meaning": "打断"
+    },
+    {
+      "word": "investigation",
+      "meaning": "调查"
+    },
+    {
+      "word": "investment",
+      "meaning": "投资"
+    },
+    {
+      "word": "joy",
+      "meaning": "快乐"
+    },
+    {
+      "word": "judgement",
+      "meaning": "判断"
+    },
+    {
+      "word": "junior",
+      "meaning": "初级的"
+    },
+    {
+      "word": "justice",
+      "meaning": "正义"
+    },
+    {
+      "word": "justify",
+      "meaning": "证明正当"
+    },
+    {
+      "word": "landscape",
+      "meaning": "风景"
+    },
+    {
+      "word": "largely",
+      "meaning": "主要地"
+    },
+    {
+      "word": "launch",
+      "meaning": "发起"
+    },
+    {
+      "word": "leadership",
+      "meaning": "领导力"
+    },
+    {
+      "word": "league",
+      "meaning": "联盟"
+    },
+    {
+      "word": "lean",
+      "meaning": "倚靠"
+    },
+    {
+      "word": "licence",
+      "meaning": "执照"
+    },
+    {
+      "word": "limited",
+      "meaning": "有限的"
+    },
+    {
+      "word": "lively",
+      "meaning": "活泼的"
+    },
+    {
+      "word": "loan",
+      "meaning": "贷款"
+    },
+    {
+      "word": "logical",
+      "meaning": "合逻辑的"
+    },
+    {
+      "word": "loose",
+      "meaning": "松的"
+    },
+    {
+      "word": "luxury",
+      "meaning": "奢侈"
+    },
+    {
+      "word": "maintain",
+      "meaning": "维持"
+    },
+    {
+      "word": "majority",
+      "meaning": "多数"
+    },
+    {
+      "word": "massive",
+      "meaning": "巨大的"
+    },
+    {
+      "word": "master",
+      "meaning": "掌握"
+    },
+    {
+      "word": "maximum",
+      "meaning": "最大的"
+    },
+    {
+      "word": "means",
+      "meaning": "手段"
+    }
+  ]
+}

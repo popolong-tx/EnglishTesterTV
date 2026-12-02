@@ -1,0 +1,27 @@
+# 本地签名材料（切勿提交）
+.signing/
+*.jks
+*.p12
+*.keystore
+
+# 本地环境配置
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Gradle / 构建产物
+.gradle/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 调试过程产物
+dev_*.png
+tools/*.png
+tools/ui*.xml
+tools/_*.xml
+tools/_extracted.js
+tools/.absession
+tools/chaos_results.json

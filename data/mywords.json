@@ -1,0 +1,877 @@
+{
+  "name": "我的手写笔记词库",
+  "version": 1,
+  "source": "13 张手写笔记照片，2026-11-29 录入",
+  "words": [
+    {
+      "no": 1,
+      "word": "balance",
+      "meaning": "平衡",
+      "note": ""
+    },
+    {
+      "no": 2,
+      "word": "mindful",
+      "meaning": "留意的",
+      "note": ""
+    },
+    {
+      "no": 3,
+      "word": "in addition",
+      "meaning": "此外",
+      "note": ""
+    },
+    {
+      "no": 4,
+      "word": "carry out",
+      "meaning": "实施",
+      "note": "笔记中文字迹潦草，按语义判为「实施」"
+    },
+    {
+      "no": 5,
+      "word": "compare A with B",
+      "meaning": "把 A 与 B 进行比较",
+      "note": ""
+    },
+    {
+      "no": 6,
+      "word": "put on diet",
+      "meaning": "控制饮食",
+      "note": "规范写法 go on a diet / be on a diet"
+    },
+    {
+      "no": 7,
+      "word": "productive",
+      "meaning": "adj. 高效的",
+      "note": ""
+    },
+    {
+      "no": 8,
+      "word": "product",
+      "meaning": "n. 产品",
+      "note": "与 produce 同记"
+    },
+    {
+      "no": 9,
+      "word": "produce",
+      "meaning": "v. 生产",
+      "note": "与 product 同记"
+    },
+    {
+      "no": 10,
+      "word": "spirits",
+      "meaning": "n. 状态",
+      "note": "笔记如此；spirits 常指「精神/情绪」"
+    },
+    {
+      "no": 11,
+      "word": "get stuck",
+      "meaning": "被困住",
+      "note": ""
+    },
+    {
+      "no": 12,
+      "word": "occur",
+      "meaning": "v. 发生",
+      "note": ""
+    },
+    {
+      "no": 13,
+      "word": "for instance",
+      "meaning": "等于 for example",
+      "note": ""
+    },
+    {
+      "no": 14,
+      "word": "tend to",
+      "meaning": "倾向于",
+      "note": "笔记写作 tent to，正确为 tend to"
+    },
+    {
+      "no": 15,
+      "word": "melody",
+      "meaning": "旋律",
+      "note": ""
+    },
+    {
+      "no": 16,
+      "word": "region",
+      "meaning": "区域",
+      "note": ""
+    },
+    {
+      "no": 17,
+      "word": "process",
+      "meaning": "v. 处理；n. 过程",
+      "note": ""
+    },
+    {
+      "no": 18,
+      "word": "temporary",
+      "meaning": "adj. 临时的",
+      "note": ""
+    },
+    {
+      "no": 19,
+      "word": "link to",
+      "meaning": "连接",
+      "note": ""
+    },
+    {
+      "no": 20,
+      "word": "in order to",
+      "meaning": "为了",
+      "note": ""
+    },
+    {
+      "no": 21,
+      "word": "distract",
+      "meaning": "v. 使…分心",
+      "note": ""
+    },
+    {
+      "no": 22,
+      "word": "play out loud",
+      "meaning": "大声播放",
+      "note": "更常见 read / say out loud"
+    },
+    {
+      "no": 23,
+      "word": "give rise to",
+      "meaning": "造成，引起",
+      "note": ""
+    },
+    {
+      "no": 24,
+      "word": "examine brain scans",
+      "meaning": "做脑部扫描检查",
+      "note": ""
+    },
+    {
+      "no": 25,
+      "word": "in charge of",
+      "meaning": "负责",
+      "note": ""
+    },
+    {
+      "no": 26,
+      "word": "lead to",
+      "meaning": "导致",
+      "note": ""
+    },
+    {
+      "no": 27,
+      "word": "play on a loop",
+      "meaning": "循环播放",
+      "note": ""
+    },
+    {
+      "no": 28,
+      "word": "in the first place",
+      "meaning": "起初",
+      "note": "与第 60 条同词，笔记另释为「一开始」"
+    },
+    {
+      "no": 29,
+      "word": "get rid of",
+      "meaning": "摆脱，除掉",
+      "note": ""
+    },
+    {
+      "no": 30,
+      "word": "on one's own",
+      "meaning": "独自地",
+      "note": ""
+    },
+    {
+      "no": 31,
+      "word": "equipment",
+      "meaning": "设备、用具",
+      "note": "笔记有涂改，按语义判为「设备、用具」"
+    },
+    {
+      "no": 32,
+      "word": "feature",
+      "meaning": "n. 特点",
+      "note": ""
+    },
+    {
+      "no": 33,
+      "word": "valuable",
+      "meaning": "adj. 有价值的",
+      "note": ""
+    },
+    {
+      "no": 34,
+      "word": "honestly",
+      "meaning": "诚实的",
+      "note": "honestly 是副词「诚实地」；形容词为 honest"
+    },
+    {
+      "no": 35,
+      "word": "hesitant",
+      "meaning": "犹豫的",
+      "note": ""
+    },
+    {
+      "no": 36,
+      "word": "situation",
+      "meaning": "n. 局面",
+      "note": ""
+    },
+    {
+      "no": 37,
+      "word": "realize",
+      "meaning": "意识到",
+      "note": "↔ 与第 74 条重复"
+    },
+    {
+      "no": 38,
+      "word": "ordinary",
+      "meaning": "adj. 普通的",
+      "note": ""
+    },
+    {
+      "no": 39,
+      "word": "curiosity",
+      "meaning": "n. 好奇",
+      "note": ""
+    },
+    {
+      "no": 40,
+      "word": "decision",
+      "meaning": "n. 决定",
+      "note": ""
+    },
+    {
+      "no": 41,
+      "word": "innocent",
+      "meaning": "adj. 天真的",
+      "note": ""
+    },
+    {
+      "no": 42,
+      "word": "guilty",
+      "meaning": "adj. 有罪的",
+      "note": ""
+    },
+    {
+      "no": 43,
+      "word": "mental health",
+      "meaning": "心理健康",
+      "note": ""
+    },
+    {
+      "no": 44,
+      "word": "praise",
+      "meaning": "表扬",
+      "note": ""
+    },
+    {
+      "no": 45,
+      "word": "criticism",
+      "meaning": "批评",
+      "note": ""
+    },
+    {
+      "no": 46,
+      "word": "expect",
+      "meaning": "v. 期望",
+      "note": ""
+    },
+    {
+      "no": 47,
+      "word": "anxiety",
+      "meaning": "n. 焦虑",
+      "note": ""
+    },
+    {
+      "no": 48,
+      "word": "argument",
+      "meaning": "争吵",
+      "note": ""
+    },
+    {
+      "no": 49,
+      "word": "go through",
+      "meaning": "穿过",
+      "note": ""
+    },
+    {
+      "no": 50,
+      "word": "struggle",
+      "meaning": "困难；n. 难做的事；v. 挣扎",
+      "note": ""
+    },
+    {
+      "no": 51,
+      "word": "fear",
+      "meaning": "害怕",
+      "note": ""
+    },
+    {
+      "no": 52,
+      "word": "missing out",
+      "meaning": "错过",
+      "note": ""
+    },
+    {
+      "no": 53,
+      "word": "common",
+      "meaning": "adj. 普通的",
+      "note": "与第 38 条 ordinary 近义"
+    },
+    {
+      "no": 54,
+      "word": "in the first place",
+      "meaning": "一开始",
+      "note": "与第 28 条重复"
+    },
+    {
+      "no": 55,
+      "word": "as much as possible",
+      "meaning": "尽可能地…",
+      "note": ""
+    },
+    {
+      "no": 56,
+      "word": "avoid",
+      "meaning": "v. 避免 + doing",
+      "note": ""
+    },
+    {
+      "no": 57,
+      "word": "go after",
+      "meaning": "追求",
+      "note": ""
+    },
+    {
+      "no": 58,
+      "word": "uninvite",
+      "meaning": "不参与",
+      "note": "常见词为 uninvited（未被邀请的）；笔记写法存疑"
+    },
+    {
+      "no": 59,
+      "word": "take risk",
+      "meaning": "去冒险",
+      "note": "规范写法 take a risk / take risks"
+    },
+    {
+      "no": 60,
+      "word": "build confidence",
+      "meaning": "建立自信",
+      "note": ""
+    },
+    {
+      "no": 61,
+      "word": "protest",
+      "meaning": "v. 抗议",
+      "note": "笔记写作 manage protest，划去 manage"
+    },
+    {
+      "no": 62,
+      "word": "manage to do",
+      "meaning": "设法做某事",
+      "note": ""
+    },
+    {
+      "no": 63,
+      "word": "interest",
+      "meaning": "n. 兴趣，利益",
+      "note": ""
+    },
+    {
+      "no": 64,
+      "word": "mix up",
+      "meaning": "混合",
+      "note": ""
+    },
+    {
+      "no": 65,
+      "word": "give out",
+      "meaning": "分发，宣布",
+      "note": ""
+    },
+    {
+      "no": 66,
+      "word": "suffer from",
+      "meaning": "遭受",
+      "note": ""
+    },
+    {
+      "no": 67,
+      "word": "deal with",
+      "meaning": "应对，处理",
+      "note": ""
+    },
+    {
+      "no": 68,
+      "word": "responsibility",
+      "meaning": "n. 责任",
+      "note": ""
+    },
+    {
+      "no": 69,
+      "word": "value",
+      "meaning": "价值、重视",
+      "note": ""
+    },
+    {
+      "no": 70,
+      "word": "take advantage of",
+      "meaning": "利用",
+      "note": "笔记有划改"
+    },
+    {
+      "no": 71,
+      "word": "multiple",
+      "meaning": "n. 数量多",
+      "note": "multiple 常作 adj.「多个的」"
+    },
+    {
+      "no": 72,
+      "word": "mysterious",
+      "meaning": "adj. 神秘的",
+      "note": ""
+    },
+    {
+      "no": 73,
+      "word": "draw attention",
+      "meaning": "吸引注意力",
+      "note": ""
+    },
+    {
+      "no": 74,
+      "word": "global",
+      "meaning": "adj. 全球的",
+      "note": "笔记有划改"
+    },
+    {
+      "no": 75,
+      "word": "limit",
+      "meaning": "v./n. 限制",
+      "note": "笔记有涂改"
+    },
+    {
+      "no": 76,
+      "word": "strike",
+      "meaning": "罢工",
+      "note": "笔记有划改"
+    },
+    {
+      "no": 77,
+      "word": "nutrient",
+      "meaning": "营养素",
+      "note": ""
+    },
+    {
+      "no": 78,
+      "word": "take in",
+      "meaning": "吸收，理解",
+      "note": ""
+    },
+    {
+      "no": 79,
+      "word": "characteristic",
+      "meaning": "特征",
+      "note": ""
+    },
+    {
+      "no": 80,
+      "word": "essential",
+      "meaning": "adj. 必不可少的",
+      "note": "笔记有划改"
+    },
+    {
+      "no": 81,
+      "word": "cashier",
+      "meaning": "n. 收银员",
+      "note": ""
+    },
+    {
+      "no": 82,
+      "word": "satisfy",
+      "meaning": "v. 令人满意",
+      "note": "笔记写作「令人满满意」，按语义判为「令人满意」"
+    },
+    {
+      "no": 83,
+      "word": "disease",
+      "meaning": "n. 疾病",
+      "note": ""
+    },
+    {
+      "no": 84,
+      "word": "refuse",
+      "meaning": "v. 拒绝",
+      "note": ""
+    },
+    {
+      "no": 85,
+      "word": "result",
+      "meaning": "n. 结果",
+      "note": "笔记有划改"
+    },
+    {
+      "no": 86,
+      "word": "reunion",
+      "meaning": "n. 团圆",
+      "note": ""
+    },
+    {
+      "no": 87,
+      "word": "your sense of self",
+      "meaning": "自我意识",
+      "note": ""
+    },
+    {
+      "no": 88,
+      "word": "map out",
+      "meaning": "详细描绘",
+      "note": ""
+    },
+    {
+      "no": 89,
+      "word": "work around the clock",
+      "meaning": "夜以继日地工作",
+      "note": ""
+    },
+    {
+      "no": 90,
+      "word": "gather information about",
+      "meaning": "收集关于…的信息",
+      "note": "笔记有涂改"
+    },
+    {
+      "no": 91,
+      "word": "a grain of sand",
+      "meaning": "一粒沙",
+      "note": ""
+    },
+    {
+      "no": 92,
+      "word": "bring sth. back to life",
+      "meaning": "让…恢复生机",
+      "note": ""
+    },
+    {
+      "no": 93,
+      "word": "in a computer simulation",
+      "meaning": "在电脑模拟中",
+      "note": "笔记标注 simulation n. 模拟"
+    },
+    {
+      "no": 94,
+      "word": "computer storage space",
+      "meaning": "电脑存储空间",
+      "note": ""
+    },
+    {
+      "no": 95,
+      "word": "achieve",
+      "meaning": "v. 达成",
+      "note": ""
+    },
+    {
+      "no": 96,
+      "word": "wisdom",
+      "meaning": "智慧",
+      "note": ""
+    },
+    {
+      "no": 97,
+      "word": "effort",
+      "meaning": "n. 努力",
+      "note": ""
+    },
+    {
+      "no": 98,
+      "word": "predict",
+      "meaning": "v. 预测",
+      "note": "笔记划去 manipulate 后改写"
+    },
+    {
+      "no": 99,
+      "word": "tool",
+      "meaning": "n. 工具",
+      "note": ""
+    },
+    {
+      "no": 100,
+      "word": "make use of",
+      "meaning": "利用",
+      "note": "与第 70 条近义"
+    },
+    {
+      "no": 101,
+      "word": "ask for",
+      "meaning": "请求",
+      "note": ""
+    },
+    {
+      "no": 102,
+      "word": "think about",
+      "meaning": "思考",
+      "note": ""
+    },
+    {
+      "no": 103,
+      "word": "ancient",
+      "meaning": "古老的",
+      "note": ""
+    },
+    {
+      "no": 104,
+      "word": "put up",
+      "meaning": "举起",
+      "note": ""
+    },
+    {
+      "no": 105,
+      "word": "pick up",
+      "meaning": "捡起，接人",
+      "note": ""
+    },
+    {
+      "no": 106,
+      "word": "turn up",
+      "meaning": "开，找到",
+      "note": "turn up 常见义为「出现；调大（音量）」"
+    },
+    {
+      "no": 107,
+      "word": "give up",
+      "meaning": "放弃",
+      "note": ""
+    },
+    {
+      "no": 108,
+      "word": "break through",
+      "meaning": "突破",
+      "note": ""
+    },
+    {
+      "no": 109,
+      "word": "benefit",
+      "meaning": "n. 好处；v. 获得好处",
+      "note": ""
+    },
+    {
+      "no": 110,
+      "word": "realize",
+      "meaning": "意识到",
+      "note": "与第 37 条重复"
+    },
+    {
+      "no": 111,
+      "word": "punish",
+      "meaning": "惩罚",
+      "note": ""
+    },
+    {
+      "no": 112,
+      "word": "appreciate",
+      "meaning": "欣赏",
+      "note": ""
+    },
+    {
+      "no": 113,
+      "word": "assessment",
+      "meaning": "评估",
+      "note": ""
+    },
+    {
+      "no": 114,
+      "word": "get access to sth.",
+      "meaning": "接近……",
+      "note": ""
+    },
+    {
+      "no": 115,
+      "word": "inspire",
+      "meaning": "激发",
+      "note": ""
+    },
+    {
+      "no": 116,
+      "word": "independent",
+      "meaning": "独立",
+      "note": ""
+    },
+    {
+      "no": 117,
+      "word": "monitor",
+      "meaning": "n. 班长；v. 监督",
+      "note": ""
+    },
+    {
+      "no": 118,
+      "word": "academic performance",
+      "meaning": "学术表现",
+      "note": ""
+    },
+    {
+      "no": 119,
+      "word": "memorize",
+      "meaning": "记忆",
+      "note": ""
+    },
+    {
+      "no": 120,
+      "word": "individual",
+      "meaning": "单独的",
+      "note": "笔记划去错误拼写后改写"
+    },
+    {
+      "no": 121,
+      "word": "purpose",
+      "meaning": "目的",
+      "note": ""
+    },
+    {
+      "no": 122,
+      "word": "drop out of school",
+      "meaning": "退学",
+      "note": ""
+    },
+    {
+      "no": 123,
+      "word": "policy",
+      "meaning": "n. 政策",
+      "note": ""
+    },
+    {
+      "no": 124,
+      "word": "stand out",
+      "meaning": "突出",
+      "note": ""
+    },
+    {
+      "no": 125,
+      "word": "province",
+      "meaning": "省份",
+      "note": ""
+    },
+    {
+      "no": 126,
+      "word": "introduce",
+      "meaning": "v. 推行",
+      "note": ""
+    },
+    {
+      "no": 127,
+      "word": "take the place of",
+      "meaning": "取代",
+      "note": ""
+    },
+    {
+      "no": 128,
+      "word": "local condition",
+      "meaning": "当地状况",
+      "note": ""
+    },
+    {
+      "no": 129,
+      "word": "resource",
+      "meaning": "资源",
+      "note": ""
+    },
+    {
+      "no": 130,
+      "word": "statement",
+      "meaning": "n. 论述",
+      "note": ""
+    },
+    {
+      "no": 131,
+      "word": "tissue",
+      "meaning": "n. 问题；v. 发行",
+      "note": "应为 issue（tissue 是「组织/纸巾」）"
+    },
+    {
+      "no": 132,
+      "word": "aging",
+      "meaning": "衰老",
+      "note": ""
+    },
+    {
+      "no": 133,
+      "word": "potentially",
+      "meaning": "有潜力",
+      "note": "potentially 是副词「潜在地」；形容词为 potential"
+    },
+    {
+      "no": 134,
+      "word": "immortal",
+      "meaning": "永生的",
+      "note": ""
+    },
+    {
+      "no": 135,
+      "word": "speck",
+      "meaning": "瑕疵",
+      "note": "speck 常指「斑点/微粒」；「瑕疵」为 flaw / blemish"
+    },
+    {
+      "no": 136,
+      "word": "optimistic",
+      "meaning": "乐观的",
+      "note": ""
+    },
+    {
+      "no": 137,
+      "word": "free",
+      "meaning": "自由；使…释放出来",
+      "note": ""
+    },
+    {
+      "no": 138,
+      "word": "preserve",
+      "meaning": "保存",
+      "note": ""
+    },
+    {
+      "no": 139,
+      "word": "form",
+      "meaning": "n. 格式；v. 形成",
+      "note": "笔记划去前面的 in，正确为 form"
+    },
+    {
+      "no": 140,
+      "word": "reveal",
+      "meaning": "揭示",
+      "note": ""
+    },
+    {
+      "no": 141,
+      "word": "structure",
+      "meaning": "结构",
+      "note": ""
+    },
+    {
+      "no": 142,
+      "word": "devoted",
+      "meaning": "奉献",
+      "note": ""
+    },
+    {
+      "no": 143,
+      "word": "filial",
+      "meaning": "孝顺的",
+      "note": ""
+    },
+    {
+      "no": 144,
+      "word": "death / die / dead",
+      "meaning": "死亡（n. / v. / adj.）",
+      "note": "笔记以括号归纳词族"
+    },
+    {
+      "no": 145,
+      "word": "advantage",
+      "meaning": "n. 利益、优点；v. 有利于",
+      "note": "与第 70 条 take advantage of 相关"
+    }
+  ]
+}
