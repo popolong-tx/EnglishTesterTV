@@ -1,14 +1,14 @@
-# 本地签名材料（切勿提交）
+# 签名材料与本地环境（切勿提交）
 .signing/
 *.jks
 *.p12
 *.keystore
-
-# 本地环境配置
 local.properties
 .idea/
 *.iml
 .DS_Store
+Thumbs.db
+desktop.ini
 
 # Gradle / 构建产物
 .gradle/
@@ -17,7 +17,16 @@ captures/
 .externalNativeBuild/
 .cxx/
 
-# 调试过程产物
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# APK 通过 GitHub Release 分发，不进源码仓库
+release/
+
+# 调试过程产物（正式截图放在 docs/screenshots/）
 dev_*.png
 tools/*.png
 tools/ui*.xml
@@ -25,3 +34,5 @@ tools/_*.xml
 tools/_extracted.js
 tools/.absession
 tools/chaos_results.json
+*.log
+*.tmp
