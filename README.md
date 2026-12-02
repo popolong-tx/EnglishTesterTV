@@ -1,4 +1,4 @@
-# 单词锁 · WordLock（EnglishTesterTV）
+# 单词锁 · WordLock
 
 面向 Android TV / 闺蜜机的「先背单词，再解锁使用」应用。基于费曼学习法与艾宾浩斯记忆曲线，未完成当天目标时拦截 HOME、应用管理器等切走操作；家长可用密码临时解锁，完成当天任务则可放行到当日结束。
 
@@ -94,7 +94,7 @@ cd android
 ./gradlew assembleRelease
 ```
 
-正式签名材料 `.signing/` 未随仓库发布。若本地放置 `.signing/standalone.p12` 与 `.signing/signing.properties`，构建脚本使用正式签名；否则 release 回退到 Android debug 签名。已签名成品见 [v1.0.0 Release](https://github.com/popolong-tx/EnglishTesterTV/releases/tag/v1.0.0)。
+正式签名材料 `.signing/` 未随仓库发布。若本地放置 `.signing/standalone.p12` 与 `.signing/signing.properties`，构建脚本使用正式签名；否则 release 回退到 Android debug 签名。已签名成品见 [v1.0.0 Release](https://github.com/popolong-tx/WordLock/releases/tag/v1.0.0)。
 
 原生层需要无障碍服务与使用情况访问权限来实现防切走与状态恢复，所有学习数据只存在设备本地。
 
